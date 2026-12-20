@@ -17,8 +17,23 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
-
+```
+import pandas as pd
+import numpy as np
+exam_data = {
+    'name': ['Aman', 'Kamal', 'Amjad', 'Rohan', 'Amit', 'Sumit', 'Matthew', 'Kartik', 'Kavita', 'Pooja'],
+    'score': [79.5, 29.0, 90.5, np.nan, 32.0, 65.0, 56.0, np.nan, 29.0, 89.0],
+    'attempts': [1, 3, 2, 3, 2, 3, 1, 1, 2, 1],
+    'qualify': ['yes', 'no', 'yes', 'no', 'no', 'yes', 'yes', 'no', 'no', 'yes']
+}
+labels = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J']
+df = pd.DataFrame(exam_data, index=labels)
+print(df)
+```
 ## Output
 
+<img width="452" height="347" alt="image" src="https://github.com/user-attachments/assets/d2ed4c02-7f70-4aa9-9589-62ce1be7b18b" />
+
+
 ## Result
+ Thus ,the  python program to using pandas is excecuted successfully.
