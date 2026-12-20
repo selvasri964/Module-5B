@@ -36,4 +36,4 @@ print(df)
 
 
 ## Result
- Thus ,the  python program to using pandas is excecuted successfully.
+ Thus ,the  python program to print a DataFrame using pandas is excecuted successfully.
